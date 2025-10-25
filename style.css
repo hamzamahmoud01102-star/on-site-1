@@ -1,0 +1,98 @@
+ .nav h1{
+    font-size: medium;
+    position: relative;
+    left: 15%;
+ }
+ .title{
+    text-align: center;
+    color : aliceblue;
+    padding-top: 25%;   
+    background-image : url(./header.jpeg);
+    height: 490px;
+ }
+ .title h1{
+      font-size: 100px;
+       margin-top: -100px;
+ }
+ .line{
+    width: 500px;
+    height: 3px;
+    background-color:  rgba(0, 153, 255, 0.384);
+    position: relative;
+    left: 360px;
+    margin-top: -125px;
+ }
+   .title p{
+      margin-top: -20px;
+      color: rgba(255, 255, 255, 0.726);
+ }
+   button{
+    background-color: transparent;
+    border: 2px solid rgba(0, 153, 255, 0.384);
+    padding: 7px 17px;
+    color: white; 
+    margin-top: 20px;
+ }
+ .main{
+    text-align: center;
+    background-color: lightgray;
+    margin-bottom: 0%;
+    padding-top: 30px;
+    padding-bottom: 20px;
+ }
+ .main p{
+   color: rgba(0, 0, 0, 0.658); 
+ }
+ .icons{
+   padding: 50px 50px;
+ }
+.icon1, .icon2, .icon3{
+      display: inline-block;
+      width: 30%;
+      text-align: center;
+      margin-top: 20px;
+      margin-left: 25px;
+}
+.text{
+      text-align: center;
+      background-color: lightgray;
+      padding-bottom: 20px;
+      padding-top: 20px;
+      margin-top: 20px;
+}
+.gallery img{
+      padding: 5px 5px;
+}
+.gallery{
+    text-align: center;
+     background-color: lightgray; 
+}
+.forms{
+     background-image: url(./WhatsApp\ Image\ 2025-10-02\ at\ 11.45.12\ AM.jpeg);
+     background-size: cover;
+     position: relative;
+     height: 650px;
+     padding: 50px 0;
+     background-color: rgba(0, 0, 0,0.6);
+}
+.forms{
+    text-align: center;
+    color: white;
+    margin-top: 100px;
+}
+.form input,
+.form textarea {
+    width: 50%; 
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: transparent;
+}
+.submit button{
+    background-color: transparent;
+    border: solid 2px lightblue;
+    width: 5%;
+    color: white;
+    margin-left: 10%;
+}
